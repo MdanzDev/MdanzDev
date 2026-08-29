@@ -1,13 +1,14 @@
-
 <h1 align="center">👋 Hi, I'm Kryz</h1>
+
 <p align="center">
-  **System Architect • Digital Creator • Automation Specialist**<br>
+  <strong>System Architect • Digital Creator • Automation Specialist</strong><br>
   Building fast, scalable, and intelligent systems for the modern digital ecosystem.
 </p>
 
 ---
 
 ### 🚀 Architecting the Future
+
 - **Founder** of **Kryz.Net** — a development collective focused on building efficient, high-performance digital systems.
 - **System Architect** at **Gamevia** — driving innovation in automation platforms with API, bot, and cloud integrations.
 - **Core Expertise:** Full-stack development, end-to-end automation, and robust system architecture.
@@ -49,13 +50,14 @@
 ---
 
 ### 📊 GitHub Metrics & Activity
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kryz&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Kryz GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kryz&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Kryz Top Languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=MdanzDev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdanzDev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev Top Languages">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kryz&theme=tokyo-night&hide_border=true" alt="Kryz Activity Graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MdanzDev&theme=tokyo-night&hide_border=true" alt="MdanzDev Activity Graph">
 </p>
 
 ---
@@ -64,7 +66,7 @@
 
 - 🖥️ **Website:** [kryz.net](https://kryz.net)
 - 💬 **WhatsApp (Direct):** [+60 137345871](https://wa.me/60137345871)
-- 📫 **Email:** kryz-xyz@kryz.net
+- 📫 **Email:** [kryz-xyz@kryz.net](mailto:kryz-xyz@kryz.net)
 - 🤝 **Partner Ecosystem:** [Gamevia.Shop](https://gamevia.shop)
 
 ---
@@ -75,7 +77,7 @@
 
 ---
 
+<!-- Snake animation (optional, only if you have the GitHub Action set up) -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kryz/Kryz/output/github-contribution-grid-snake.svg" alt="snake animation">
+  <img src="https://raw.githubusercontent.com/MdanzDev/MdanzDev/output/github-contribution-grid-snake.svg" alt="snake animation">
 </p>
-
