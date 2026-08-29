@@ -52,13 +52,13 @@
 ### 📊 GitHub Metrics & Activity
 
 <p align="center">
-  <!-- Alternative stats service (fork of github-readme-stats) -->
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=MdanzDev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev GitHub Stats">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=MdanzDev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev Top Languages">
+  <!-- Updated to use github-stats-extended -->
+  <img src="https://github-stats-extended.vercel.app/api?username=MdanzDev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev GitHub Stats">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MdanzDev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev Top Languages">
 </p>
 
 <p align="center">
-  <!-- Alternative activity graph service -->
+  <!-- Activity graph (unchanged – replace if extended version provides one) -->
   <img src="https://github-readme-activity-graph.cyclic.app/graph?username=MdanzDev&theme=tokyo-night&hide_border=true" alt="MdanzDev Activity Graph">
 </p>
 
