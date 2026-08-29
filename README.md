@@ -52,12 +52,14 @@
 ### 📊 GitHub Metrics & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MdanzDev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdanzDev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev Top Languages">
+  <!-- Alternative stats service (fork of github-readme-stats) -->
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=MdanzDev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev GitHub Stats">
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=MdanzDev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev Top Languages">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MdanzDev&theme=tokyo-night&hide_border=true" alt="MdanzDev Activity Graph">
+  <!-- Alternative activity graph service -->
+  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=MdanzDev&theme=tokyo-night&hide_border=true" alt="MdanzDev Activity Graph">
 </p>
 
 ---
@@ -74,10 +76,3 @@
 ### 💬 Philosophy
 
 > “Precision in Protection. Excellence in Execution. Code that performs.”
-
----
-
-<!-- Snake animation (optional, only if you have the GitHub Action set up) -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MdanzDev/MdanzDev/output/github-contribution-grid-snake.svg" alt="snake animation">
-</p>
