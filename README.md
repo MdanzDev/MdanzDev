@@ -1,5 +1,5 @@
 <h1 align="center">
- <img src="https://giphy.com/embed/y0tiEDis1nohWN7boc"/>
+ <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3cwbGh4NXM1cWVlOXg2Mzl6OTM2aHlldzN3bWt6ZXVsYTBpcDhoNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/y0tiEDis1nohWN7boc/giphy.gif"/>
 </h1>
 
 <h1 align="center">👋 Hi, I'm Kryz</h1>
