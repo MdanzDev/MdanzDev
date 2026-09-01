@@ -1,4 +1,5 @@
-![Alt text](https://giphy.com/embed/y0tiEDis1nohWN7boc)
+ <img src="https://giphy.com/embed/y0tiEDis1nohWN7boc
+"/>
 
 <h1 align="center">👋 Hi, I'm Kryz</h1>
 
