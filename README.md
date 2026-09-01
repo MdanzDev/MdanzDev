@@ -33,10 +33,11 @@
 
 | Project | Description | Tech Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **Kryz.Net Portal** | Centralized hub for team collaboration, projects, and digital integrations. | Next.js, Express, PostgreSQL | Active Development |
+| **Kryz-Net Portal** | Centralized hub for team collaboration, projects, and digital integrations. | Next.js, Express, PostgreSQL | Active Development |
 | **Gamevia-Bot** | Multi-functional, high-reliability automation bot for WhatsApp networks. | Node.js, Baileys | Production |
 | **NexzonBlaze** | Advanced WhatsApp bot featuring AI capabilities and complex payload logic. | Node.js, Baileys | Feature Build |
 | **Mallz Platform** | Flexible e-commerce storefront with live editing and granular admin controls. | HTML, CSS, JS, JSON | Deployment |
+| **Topup.Kryz-Net** | Fully working Topup Platform connected to 2 services provider and 2 payment gateway. Flexible, Configurable, Scalable. | HTML, NextJS, Supabase, TypeScript, APIs | Active Deployment & Usage |
 
 ---
 
