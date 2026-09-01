@@ -58,10 +58,9 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MdanzDev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="MdanzDev Top Languages">
 </p>
 
-<p align="center">
-  <!-- Activity graph (unchanged – replace if extended version provides one) -->
-  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=MdanzDev&theme=tokyo-night&hide_border=true" alt="MdanzDev Activity Graph">
-</p>
+![Alt text](./activity.gif)
+
+
 
 ---
 
